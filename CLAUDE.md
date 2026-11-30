@@ -95,10 +95,11 @@ One status vocabulary, the same as the pricing cards in the app: **Coming soon**
 | Claim (future tense) | Where | Basis in the app code |
 |---|---|---|
 | Publisher-controlled curation: deal packages will be built through the publisher's supply partners | Home tile, Services (Act stage) | None; the scan only reports whether curation-ready sellers are declared |
-| Yield Assistant will learn the publisher's stack over time and track buying trends across the market | Services (Act stage) | None: v1 keeps no memory of earlier reports and tracks no trends |
 
 ### Removed (do not reinstate without a shipped feature behind it)
 
+Yield Assistant learning the stack over time or tracking market buying trends
+(removed 2026-11-30 so the assistant card reads as fully live);
 AI agents that continuously monitor news, releases and transcripts; engines that
 are swapped as better ones appear; scan history that feeds predictions and
 makes the system more accurate over time; "AI-native" and "AI-assisted
