@@ -61,7 +61,7 @@ One status vocabulary, the same as the pricing cards in the app: **Coming soon**
   (/signup?plan=pro), which leads to Pro checkout, the same way Starter's
   Get started does (app PR 33). No "Apply Now" variant.
 - No onboarding session anywhere: Pro is presented as a service that runs on
-  its own schedule (rescans, change alerts, Yield Assistant), not as a call.
+  its own schedule (rescans, change alerts, Ellis), not as a call.
 - Scope: Valadisse works from the ads.txt file a site publishes and, for
   Starter, the ad server reports a customer uploads. No claim about ad formats,
   devices or "integrated strategy"; check-claims bans them.
@@ -87,8 +87,8 @@ One status vocabulary, the same as the pricing cards in the app: **Coming soon**
 | Weekly report by email with the latest scan and what changed (Starter) | How It Works, Services FAQ | App PR 17; Starter card |
 | The Floor Optimization Index and the report-based Demand Diversity scores are calculated from the uploaded ad server report (Starter) | How It Works, Services FAQ | App PR 27, live on /reports |
 | Data is encrypted in transit and at rest | Services | Supabase documents "all customer data is encrypted at rest with AES-256 and in transit via TLS" (supabase.com/security) and "data is encrypted at rest and in transit by Supabase" (docs, shared responsibility model). Scope: the app's HTTPS traffic and the hosted database; direct database connections do not enforce SSL unless switched on |
-| Yield Assistant (Pro): an AI analyst that answers plain-English questions about the account's own scores and uploaded data, grounded in that data | Home, Services, How It Works | App PR 29 and 30, on by default for Pro |
-| Valadisse never uses customer data to train AI models (Yield Assistant sends an outside AI provider only what one answer needs, under no-training terms) | Services FAQ, privacy.html section 6 | Privacy section 6 rewritten 2026-11-25; provider no-training terms to be confirmed by counsel |
+| Ellis, your AI yield assistant (Pro; named Yield Assistant until 2026-12-01): answers plain-English questions about the account's own scores and uploaded data, grounded in that data | Home, Services, How It Works | App PR 29 and 30, on by default for Pro |
+| Valadisse never uses customer data to train AI models (Ellis sends an outside AI provider only what one answer needs, under no-training terms) | Services FAQ, privacy.html section 6 | Privacy section 6 rewritten 2026-11-25; provider no-training terms to be confirmed by counsel |
 
 ### Coming soon (the part that is not live; "Coming soon" pill)
 
@@ -98,7 +98,7 @@ One status vocabulary, the same as the pricing cards in the app: **Coming soon**
 
 ### Removed (do not reinstate without a shipped feature behind it)
 
-Yield Assistant learning the stack over time or tracking market buying trends
+Ellis (formerly Yield Assistant) learning the stack over time or tracking market buying trends
 (removed 2026-11-30 so the assistant card reads as fully live);
 AI agents that continuously monitor news, releases and transcripts; engines that
 are swapped as better ones appear; scan history that feeds predictions and

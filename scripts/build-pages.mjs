@@ -25,7 +25,7 @@ export const CANONICAL_DEFINITION =
   'Valadisse is a diagnostic service for independent digital publishers. It shows why ad inventory is being filtered out of buyer demand and what to fix.';
 
 // The day the site pages last changed in substance; the sitemap's lastmod for them.
-export const PAGES_UPDATED = '2026-11-30';
+export const PAGES_UPDATED = '2026-12-01';
 
 export const PAGES = [
   {
@@ -42,7 +42,7 @@ export const PAGES = [
     path: '/services/',
     title: 'Services | Valadisse ad monetization diagnostics',
     description:
-      'What the free scan shows, what Starter and Pro add and cost, Yield Assistant for Pro, and Advisory scoped by engagement.',
+      'What the free scan shows, what Starter and Pro add and cost, Ellis, the AI yield assistant in Pro, and Advisory scoped by engagement.',
   },
   {
     id: 'contact',
