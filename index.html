@@ -1276,8 +1276,8 @@
   <!-- Home CTA band -->
   <section class="py-16 bg-ink hm-cta" aria-label="Call to action">
     <div class="max-w-6xl mx-auto px-6 text-center">
-      <h2 class="font-serif text-3xl md:text-4xl text-white mb-4">Find out how much of your inventory buyers can reach.</h2>
-      <p class="text-white/60 mb-8">The free scan includes an estimated range per thousand impressions if the gaps are fixed. An estimate, not a guarantee.</p>
+      <h2 class="font-serif text-3xl md:text-4xl text-white mb-4">Are buyers skipping your ad space?</h2>
+      <p class="text-white/60 mb-8">The free scan checks your site the way buyers do and shows your Health Score and how many premium exchanges are missing.</p>
       <a href="https://app.valadisse.com/scan" target="_blank" class="btn-primary">Run Your Free Scan →</a>
       <p class="font-mono text-xs text-white/40 mt-4">Free. No signup. Results in seconds.</p>
     </div>
@@ -2169,5 +2169,26 @@
 
 </script>
  
+<script>
+/* Outreach links (2026-12-01). An outreach email can link here with
+   ?r=<tag>&domain=<their site>. Pass both on to every free-scan link, so the
+   scan opens on their own domain and the app credits the visit to that email
+   (app /scan records ?r=). Anything malformed is ignored and links stay as they are. */
+(function () {
+  try {
+    var q = new URLSearchParams(location.search);
+    var r = q.get('r') || '';
+    var d = (q.get('domain') || '').toLowerCase();
+    if (!/^[A-Za-z0-9_-]{10,32}$/.test(r)) return;
+    if (!/^(?=.{1,253}$)([a-z0-9-]{1,63}\.)+[a-z]{2,63}$/.test(d)) d = '';
+    document.querySelectorAll('a[href^="https://app.valadisse.com/scan"]').forEach(function (a) {
+      var u = new URL(a.href);
+      if (d) u.searchParams.set('domain', d);
+      u.searchParams.set('r', r);
+      a.href = u.toString();
+    });
+  } catch (e) {}
+})();
+</script>
 </body>
 </html>
