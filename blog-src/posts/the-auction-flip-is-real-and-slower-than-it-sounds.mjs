@@ -79,7 +79,7 @@ export default {
     },
   ],
   body: `
-In October, Prebid proposed reversing the order of the header bidding auction. Today, Prebid picks its best bid and hands that price to Google Ad Manager, where Google's own exchange competes against it. Under the proposal, ad servers, Google's included, would instead submit bids into a final auction that Prebid runs (Sluis, 2026; Shields, 2026). Two months later, the idea has moved from a conference stage toward code, and the court order behind it is still waiting on a signature. The flip looks real. It also looks slower than the October headlines suggested.
+In October, Prebid proposed reversing the order of the header bidding auction. Today, Prebid picks its best bid and hands that price to Google Ad Manager, where Google's own exchange competes against it. Under the proposal, ad servers, Google's included, would instead submit bids into a final auction that Prebid runs (Sluis, 2026; Shields, 2026). Two months later, the idea has moved from a conference stage toward code, and the court order behind it is still waiting on a signature. The flip looks real. It also looks slower than the October headlines suggested. That is not a reason to wait: the framework is due to be formalized in the first quarter of 2027, and getting ready takes months.
 
 ### What has moved since October
 
@@ -95,7 +95,7 @@ Judge Brinkema's remedies decision, filed on September 2 and unsealed on Septemb
 
 On October 2, the parties filed a proposed final judgment with their disagreements marked. The Justice Department wants AdX open to Prebid within six months; Google asked for twelve, plus up to 24 more months outside the US. The obligations start 60 days after the judge signs (Rijo, 2026b). As of this writing, we have found no public report that the judgment has been signed. Until it is, the clock has not started, and any appeal could add time.
 
-Our reading: even if the judgment were signed this month, 60 days plus a six to twelve month build puts a working AdX connection somewhere between late summer 2027 and early 2028.
+Our reading: even if the judgment were signed this month, 60 days plus a six to twelve month build puts a working AdX connection somewhere between late summer 2027 and early 2028. That is the full build. The framework is due sooner, in the first quarter of 2027, and publishers who want a place in the first pilots will need to be ready by then.
 
 ### Why to prepare now
 
@@ -103,19 +103,19 @@ These readings are analysis, not findings from the sources.
 
 The direction is set. A court has ordered the integrations, Prebid has a design, and engineering work has started. What is not set is the shape of Google's integration or the final spec. Rebuilding a stack now means building to a moving target.
 
-Waiting it out has a cost too. When pilots open and bid data starts to flow, the publishers who benefit first will be the ones ready to use it. Two things change if the flip lands. The final decision on who wins an impression moves from Google's system to an auction the publisher configures. And losing bids become visible: who showed up, how close they came, and where floors are helping or getting in the way.
+Waiting until 2027 to start has a cost too. When pilots open and bid data starts to flow, the publishers who benefit first will be the ones ready to use it. Two things change if the flip lands. The final decision on who wins an impression moves from Google's system to an auction the publisher configures. And losing bids become visible: who showed up, how close they came, and where floors are helping or getting in the way.
 
-So the right move is to prepare now and be ready by the end of the first quarter of 2027, when the framework is due to be formalized and before pilots open. Prepare, but don't re-architect.
+So the right move is to start now and be ready by the end of the first quarter of 2027 at the latest, when the framework is due to be formalized and before pilots open. Prepare, but don't re-architect.
 
 ### The readiness list
 
-Most of this can be done in the next few months.
+Each step below can start this month.
 
 1. **Know what you run.** Client-side Prebid, Prebid Server, or both, and who controls the configuration. If a partner manages your stack, ask how they plan to handle ad server bidding and who will own the bid data.
 2. **Make sure buyers can find and verify you.** More transparency only pays if buyers can trace and trust your supply. Gaps in how your inventory is declared and reached show up as weaker bids, losing bids included.
 3. **Decide where bid data will land.** Wins and losses need somewhere to go and someone, or something, to read them. Pick that before the volume arrives.
-4. **Ask your partners about pilots.** If your managed service or main SSP plans to take part in 2027 pilots, find out whether your inventory can be included and what it would take.
-5. **Don't re-architect yet.** Prepare, but wait for the final spec and a signed judgment before moving your stack.
+4. **Ask your partners about pilots.** If your managed service or main SSP plans to take part in next year's pilots, ask now whether your inventory can be included and what it would take.
+5. **Don't re-architect yet.** Do the preparation now, but hold off on moving your stack until the final spec and a signed judgment are in.
 
 **Dates to watch:** the judge's signature on the final judgment, which starts the 60-day clock; any appeal; Prebid's formal adoption of the framework, targeted for the first quarter of 2027; and whether Google commits to the server-side route or only Prebid.js.
 `,
