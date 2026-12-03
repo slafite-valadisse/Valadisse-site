@@ -88,12 +88,14 @@ One status vocabulary, the same as the pricing cards in the app: **Coming soon**
 | The Floor Optimization Index and the report-based Demand Diversity scores are calculated from the uploaded ad server report (Starter) | How It Works, Services FAQ | App PR 27, live on /reports |
 | Data is encrypted in transit and at rest | Services | Supabase documents "all customer data is encrypted at rest with AES-256 and in transit via TLS" (supabase.com/security) and "data is encrypted at rest and in transit by Supabase" (docs, shared responsibility model). Scope: the app's HTTPS traffic and the hosted database; direct database connections do not enforce SSL unless switched on |
 | Ellis, your AI yield assistant (Pro; named Yield Assistant until 2026-12-01): answers plain-English questions about the account's own scores and uploaded data, grounded in that data | Home, Services, How It Works | App PR 29 and 30, on by default for Pro |
+| Company profile (Pro): the customer confirms it once and Ellis tailors every answer to the business | Services (Pro card) | Ellis V2, live in the app 2026-12-02 |
 | Valadisse never uses customer data to train AI models (Ellis sends an outside AI provider only what one answer needs, under no-training terms) | Services FAQ, privacy.html section 6 | Privacy section 6 rewritten 2026-11-25; provider no-training terms to be confirmed by counsel |
 
 ### Coming soon (the part that is not live; "Coming soon" pill)
 
 | Claim (future tense) | Where | Basis in the app code |
 |---|---|---|
+| Weekly market brief (Pro): each week it will cover what changed for publishers, what it means and what to do, reviewed by Valadisse | Services (Pro card) | Ellis V2 in the app shows it as Coming soon until the first approved brief is out; drop the pill on both together |
 | Publisher-controlled curation: deal packages will be built through the publisher's supply partners | Home tile, Services (Act stage) | None; the scan only reports whether curation-ready sellers are declared |
 
 ### Removed (do not reinstate without a shipped feature behind it)

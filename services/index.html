@@ -187,6 +187,13 @@
 #page-services .plan .hol{position:absolute;top:-11px;left:16px;margin:0;font:500 10px/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:#fff;background:var(--navy);padding:6px 9px;border-radius:999px}
 #page-services .plan .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 #page-services .plan [hidden]{display:none}
+#page-services .plan.pro .pd{flex:0 0 auto}
+#page-services .plan .pfs{flex:1;display:grid;gap:8px;align-content:start;margin:0 0 6px;padding-top:10px;border-top:1px solid var(--line-2)}
+#page-services .plan .pf{position:relative;margin:0;padding-left:14px;font-size:13.5px;line-height:1.45;color:var(--muted)}
+#page-services .plan .pf::before{content:"";position:absolute;left:0;top:.6em;width:6px;height:6px;border-radius:50%;background:var(--orange)}
+#page-services .plan .pf b{color:var(--navy);font-weight:600}
+#page-services .plan .pf-s{display:inline;margin:0 0 0 2px}
+#page-services .plan .pf-s .pill.soon{font-size:10px;padding:3px 7px;vertical-align:1px}
 #page-services .def{padding-block:24px 8px}
 #page-services .def .box{display:grid;gap:10px;max-width:860px}
 #page-services .def p.lead{color:var(--navy);font-size:clamp(16px,1.6vw,18px)}
@@ -1553,6 +1560,10 @@
       <p class="pp" data-list-price hidden><b>$799</b><small>/mo</small></p>
       <p class="pn" data-holiday-until="2026-12-31">50% off your first 6 months, then $799/mo</p>
       <p class="pd">Everything in Starter, run for you: scheduled rescans, an email the day something changes, and Ellis, your AI yield assistant, for your questions.</p>
+      <div class="pfs">
+        <div class="pf"><b>Company profile:</b> confirm it once, and Ellis tailors every answer to your business.</div>
+        <div class="pf"><b>Weekly market brief:</b> each week it will cover what changed for publishers, what it means for you and what to do, reviewed by Valadisse. <p class="pf-s"><span class="meta-pill status-pill pill soon" title="Not live yet. Included in the plan when it ships.">Coming soon</span></p></div>
+      </div>
       <a class="btn" href="https://app.valadisse.com/signup?plan=pro" target="_blank">Start Pro</a>
     </article>
     <article class="plan">
