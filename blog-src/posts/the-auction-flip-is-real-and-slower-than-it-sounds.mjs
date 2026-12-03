@@ -2,14 +2,14 @@
 // paragraphs, numbered lists, **bold**, *italic*, [text](url).
 // Run `node scripts/build-blog.mjs` after editing.
 export default {
-  title: 'The auction flip is real, and slower than it sounds. Use 2027 to get ready',
+  title: 'The auction flip is real, and slower than it sounds. Get ready before the 2027 pilots',
   slug: 'the-auction-flip-is-real-and-slower-than-it-sounds',
   date: '2026-12-03',
   author: 'Stephan Lafite',
   category: 'Market shifts',
   readTime: '5 min',
   excerpt:
-    'Two months after Prebid proposed letting ad servers bid into its auction, the first code work is queued and the court order is still unsigned. Why 2027 is a preparation year for independent publishers.',
+    'Two months after Prebid proposed letting ad servers bid into its auction, the first code work is queued and the court order is still unsigned. Why independent publishers should prepare now, before pilots open in 2027.',
   sources: [
     {
       author: 'Prebid.org',
@@ -97,7 +97,7 @@ On October 2, the parties filed a proposed final judgment with their disagreemen
 
 Our reading: even if the judgment were signed this month, 60 days plus a six to twelve month build puts a working AdX connection somewhere between late summer 2027 and early 2028.
 
-### Why 2027 is the year to prepare
+### Why to prepare now
 
 These readings are analysis, not findings from the sources.
 
@@ -105,9 +105,11 @@ The direction is set. A court has ordered the integrations, Prebid has a design,
 
 Waiting it out has a cost too. When pilots open and bid data starts to flow, the publishers who benefit first will be the ones ready to use it. Two things change if the flip lands. The final decision on who wins an impression moves from Google's system to an auction the publisher configures. And losing bids become visible: who showed up, how close they came, and where floors are helping or getting in the way.
 
-So the right move for 2027 is preparation, not re-architecture.
+So the right move is to prepare now and be ready by the end of the first quarter of 2027, when the framework is due to be formalized and before pilots open. Prepare, but don't re-architect.
 
 ### The readiness list
+
+Most of this can be done in the next few months.
 
 1. **Know what you run.** Client-side Prebid, Prebid Server, or both, and who controls the configuration. If a partner manages your stack, ask how they plan to handle ad server bidding and who will own the bid data.
 2. **Make sure buyers can find and verify you.** More transparency only pays if buyers can trace and trust your supply. Gaps in how your inventory is declared and reached show up as weaker bids, losing bids included.
