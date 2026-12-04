@@ -27,9 +27,9 @@ const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const FILES = ['site-src/index.html', 'blog/index.html', 'scripts/build-blog.mjs', 'scripts/build-pages.mjs'];
 const PAGES = ['site-src/index.html', 'blog/index.html'];
 
-// Publisher-Controlled Curation, and since 2026-12-03 the Pro card's weekly
-// market brief (pill until the first approved brief is out, same as the app).
-const EXPECTED_COMING_SOON = 2;
+// Only the Pro card's weekly market brief since 2026-12-04 (pill until the first
+// approved brief is out, same as the app). Publisher-Controlled Curation was dropped.
+const EXPECTED_COMING_SOON = 1;
 
 // Coming-soon features: any sentence mentioning one must contain "will".
 // Scheduled monitoring, change alerts and the report-based scores shipped in the
