@@ -27,15 +27,15 @@ const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const FILES = ['site-src/index.html', 'blog/index.html', 'scripts/build-blog.mjs', 'scripts/build-pages.mjs'];
 const PAGES = ['site-src/index.html', 'blog/index.html'];
 
-// Only Publisher-Controlled Curation since 2026-11-30 (the Ellis, formerly Yield Assistant,
-// learning line was removed so the assistant card reads as fully live).
+// Only the Pro card's weekly market brief since 2026-12-04 (pill until the first
+// approved brief is out, same as the app). Publisher-Controlled Curation was dropped.
 const EXPECTED_COMING_SOON = 1;
 
 // Coming-soon features: any sentence mentioning one must contain "will".
 // Scheduled monitoring, change alerts and the report-based scores shipped in the
 // app (PR 17, PR 27), so they are no longer listed here.
 const FUTURE_TENSE_PHRASES = [
-  'plain-English digest', 'curated deal packages', 'Deal packages', 'learn your stack', 'buying trends',
+  'plain-English digest', 'curated deal packages', 'Deal packages', 'learn your stack', 'buying trends', 'market brief',
 ];
 
 const BANNED = [
