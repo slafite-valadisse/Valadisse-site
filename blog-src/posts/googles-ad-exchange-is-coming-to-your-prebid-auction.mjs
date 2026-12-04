@@ -83,9 +83,7 @@ A federal judge has ordered Google to open its ad exchange to Prebid, the open-s
 
 ### Prebid has started building it
 
-On November 19, Prebid published the technical spec for "ad server adapters," the connection that lets an ad server such as GAM send bids and deals into Prebid Server, the server-side version of Prebid. A week later it was marked Ready for Dev, meaning the spec is set and waiting for Prebid's developers to build it (Prebid.org, 2026). It is a small piece, but it is the first code toward the flipped auction.
-
-Independent research firm W Media Research expects Prebid to formally adopt the framework in the first quarter of 2027, with limited publisher pilots during 2027 and broad adoption in 2028 or later, depending largely on how fully Google takes part (Weide, 2026; Rijo, 2026c).
+The flip has moved from proposal to engineering. In late November, Prebid settled the spec for the first technical piece, the connection that lets an ad server such as GAM send bids into Prebid Server, and queued it for its developers to build (Prebid.org, 2026). Independent research firm W Media Research expects the framework to be adopted in early 2027, with first publisher pilots during 2027 and wider adoption from 2028, depending on how fully Google takes part (Weide, 2026; Rijo, 2026c).
 
 ### What changes for you
 
