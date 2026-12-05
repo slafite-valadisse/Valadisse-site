@@ -9,7 +9,7 @@ export default {
   category: 'Market shifts',
   readTime: '4 min',
   excerpt:
-    'A court has ordered Google to open its ad exchange to Prebid, and Prebid has queued the first code for a flipped auction. What changes for independent publishers, and how to get ready by early 2027.',
+    "A court ordered Google to open its ad exchange to Prebid, and Prebid has started building a flipped auction. Here's what changes for independent publishers, and how to be ready by early 2027.",
   sources: [
     {
       author: 'Prebid.org',
@@ -79,34 +79,40 @@ export default {
     },
   ],
   body: `
-A federal judge has ordered Google to open its ad exchange to Prebid, the open-source header bidding software many independent publishers run. Prebid wants to go further and flip the auction. Today, Prebid hands its best bid to Google Ad Manager (GAM), which makes the final call. Under the flip, ad servers, including GAM, would bid into a final auction that Prebid runs (Sluis, 2026; Shields, 2026). In November, Prebid queued the first code for it. The framework is targeted for early 2027 and getting ready takes months, so the time to start is now.
+Here's the short version. A federal judge has ordered Google to open its ad exchange to Prebid, the open-source header bidding software a lot of independent publishers already run. And Prebid wants to go a step further: flip the auction.
+
+Right now, Prebid hands its best bid to Google Ad Manager (GAM), and GAM makes the final call. Flip it, and ad servers, GAM included, bid into a final auction that Prebid runs (Sluis, 2026; Shields, 2026). In November, Prebid queued the first code for it. The framework is targeted for early 2027, and getting ready takes a few months. So the time to start is now.
 
 ### Prebid has started building it
 
-The flip has moved from proposal to engineering. In late November, Prebid settled the spec for the first technical piece, the connection that lets an ad server such as GAM send bids into Prebid Server, and queued it for its developers to build (Prebid.org, 2026). Independent research firm W Media Research expects the framework to be adopted in early 2027, with first publisher pilots during 2027 and wider adoption from 2028, depending on how fully Google takes part (Weide, 2026; Rijo, 2026c).
+This isn't a conference-stage idea anymore. In late November, Prebid locked the spec for the first piece, the connection that lets an ad server like GAM send bids into Prebid Server, and handed it to its developers to build (Prebid.org, 2026). Independent research firm W Media Research expects the framework to be adopted in early 2027, with first publisher pilots during 2027 and wider adoption from 2028. A lot depends on how fully Google plays along (Weide, 2026; Rijo, 2026c).
 
 ### What changes for you
 
-GAM bundles two things: the ad server that decides which ad runs on your page, and AdX, Google's ad exchange, where buyers bid on your impressions. Because both sit in one product, the exchange competing for your inventory also controls the final decision.
+Quick refresher. GAM does two jobs. It's the ad server that decides which ad runs on your page, and it houses AdX, Google's ad exchange, where buyers bid on your impressions. So the exchange competing for your inventory is also the one picking the winner. That's what the court went after.
 
-Judge Brinkema's September ruling did not force Google to sell AdX. It ordered Google to connect AdX and its ad server to Prebid on equal terms, to let AdX bid into rival ad servers, and to give publishers data on the bids they win and lose. A court-appointed monitor, backed by a technical committee, will check Google's compliance for six years, and the rules apply worldwide (Schiff, 2026; Rijo, 2026a).
+Judge Brinkema's September ruling didn't make Google sell AdX. It ordered Google to connect AdX and its ad server to Prebid on equal terms, let AdX bid into rival ad servers, and give publishers data on the bids they win and lose. A court-appointed monitor, backed by a technical committee, will keep an eye on Google for six years, and the rules apply worldwide (Schiff, 2026; Rijo, 2026a).
 
-Our reading: if the flip lands, two things change. The final call on who wins an impression moves to an auction you configure. And losing bids become visible: who bid, how close they came, and where your floors help or hurt.
+Valadisse's take: if the flip lands, two things change for you. You get the final call on who wins an impression, through an auction you configure. And you finally see the losing bids: who showed up, how close they came, and where your floors help or hurt.
 
 ### Why prepare now
 
-The order is not final yet. On October 2, the Justice Department and Google filed a proposed final judgment that still needs the judge's signature. The Justice Department wants AdX open to Prebid within six months, Google asked for twelve, plus up to 24 more months outside the US, and the obligations start 60 days after signing (Rijo, 2026b). We have found no public report that it has been signed, and an appeal could add time.
+One catch: the order isn't final yet. On October 2, the Justice Department and Google filed a proposed final judgment that still needs the judge's signature. The Justice Department wants AdX open to Prebid within six months. Google asked for twelve, plus up to 24 more months outside the US. Either way, the clock starts 60 days after signing (Rijo, 2026b). Valadisse hasn't found any public report that it's been signed yet, and an appeal could add time.
 
-Our reading: even with a signature this month, a working AdX connection is likely between late summer 2027 and early 2028. The framework comes sooner, and publishers who want into the first pilots need to be ready by then. Start now, be ready by the end of the first quarter of 2027 at the latest, and don't rebuild your stack until the final spec is out.
+Valadisse's take: even if the judge signs this month, a working AdX connection probably lands somewhere between late summer 2027 and early 2028. The framework comes sooner, and if you want into the first pilots, you need to be ready by then. So start now, aim to be ready by the end of the first quarter of 2027 at the latest, and don't rebuild your stack until the final spec is out.
 
 ### Five steps to start now
 
-1. **Know what you run.** Client-side Prebid, Prebid Server or both, and who controls the setup. If a partner manages it, ask who will own the bid data.
+1. **Know what you run.** Client-side Prebid, Prebid Server or both, and who controls the setup. If a partner manages it, ask who'll own the bid data.
 2. **Make sure buyers can find and verify you.** Gaps in how your inventory is declared show up as weaker bids.
-3. **Decide where bid data will land.** Pick the place, and the person or tool that will read it, before the volume arrives.
-4. **Ask your partners about pilots.** Find out whether your inventory can join next year's pilots and what it would take.
-5. **Hold off on rebuilding.** Wait for the final spec and a signed judgment before moving your stack.
+3. **Decide where bid data will land.** Pick the place, and the person or tool that'll read it, before the volume shows up.
+4. **Ask your partners about pilots.** Find out if your inventory can join next year's pilots and what it would take.
+5. **Hold off on rebuilding.** Wait for the final spec and a signed judgment before you move anything.
 
 **Dates to watch:** the judge's signature, which starts the 60-day clock; any appeal; Prebid's formal adoption of the framework, targeted for early 2027; and whether Google connects through Prebid Server or only through the browser version, Prebid.js, which could slow the flip (Rijo, 2026c).
+
+### Valadisse has your back
+
+That's a lot to track on top of running a site, and you don't have to do it alone. Valadisse keeps up with the court, the spec and the pilots, handles the prep on your behalf, and tells you when it's actually time to move. You keep your focus on your business.
 `,
 };
