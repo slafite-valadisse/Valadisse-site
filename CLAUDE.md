@@ -90,6 +90,8 @@ One status vocabulary, the same as the pricing cards in the app: **Coming soon**
 | Ellis, your AI yield assistant (Pro; named Yield Assistant until 2026-12-01): plain-English answers from the account's own data, tailored to the business (company profile, Ellis V2 live 2026-12-02). Beside the AI pill, the text drops "AI": "your yield assistant" | Home, Services, How It Works | App PR 29 and 30, on by default for Pro |
 | Valadisse never uses customer data to train AI models (Ellis sends an outside AI provider only what one answer needs, under no-training terms) | Services FAQ, privacy.html section 6 | Privacy section 6 rewritten 2026-11-25; provider no-training terms to be confirmed by counsel |
 
+The Starter and Pro plan cards on Services list the same feature bullets as the app's pricing cards (since 2026-12-05). Change them together.
+
 ### Coming soon (the part that is not live; "Coming soon" pill)
 
 | Claim (future tense) | Where | Basis in the app code |

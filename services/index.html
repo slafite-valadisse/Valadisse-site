@@ -187,7 +187,7 @@
 #page-services .plan .hol{position:absolute;top:-11px;left:16px;margin:0;font:500 10px/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:#fff;background:var(--navy);padding:6px 9px;border-radius:999px}
 #page-services .plan .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 #page-services .plan [hidden]{display:none}
-#page-services .plan.pro .pd{flex:0 0 auto}
+#page-services .plan.has-pf .pd{flex:0 0 auto}
 #page-services .plan .pfs{flex:1;display:grid;gap:8px;align-content:start;margin:0 0 6px;padding-top:10px;border-top:1px solid var(--line-2)}
 #page-services .plan .pf{position:relative;margin:0;padding-left:14px;font-size:13.5px;line-height:1.45;color:var(--muted)}
 #page-services .plan .pf::before{content:"";position:absolute;left:0;top:.6em;width:6px;height:6px;border-radius:50%;background:var(--orange)}
@@ -1377,12 +1377,12 @@
 <article class="card wide">
   <button class="chead" type="button" aria-expanded="false" aria-controls="svc-cd3">
     <span class="pills"><span class="pill">Starter</span></span>
-    <span class="ctitle">Supply chain change detection each time you scan</span>
+    <span class="ctitle">Change detection on every scan</span>
     <span class="chook">Each scan is compared with the last, and seller changes are flagged.</span>
     <span class="cmore">Details</span>
   </button>
   <div class="cdetail" id="svc-cd3"><div><div class="pad">
-    <p class="nl"><b>What you no longer do:</b> Compare supply chain records by hand.</p>
+    <p class="nl"><b>What you no longer do:</b> Compare ads.txt versions by hand.</p>
     <p class="why">An unplanned change is caught at the next scan.</p>
     <p class="cn"><span>Feeds</span><i>Weekly report</i><i>Change alerts</i></p>
   </div></div></div>
@@ -1532,24 +1532,33 @@
       <p class="pd">Health Score, floor signal and the count of missing exchanges.</p>
       <a class="btn" href="https://app.valadisse.com/scan" target="_blank">Run Your Free Scan →</a>
     </article>
-    <article class="plan">
+    <article class="plan has-pf">
       <p class="hol" data-holiday-until="2026-12-31">Holiday price: ends Dec 31</p>
       <p class="pk">Starter</p>
       <p class="pp" data-holiday-until="2026-12-31"><s><span class="sr">Regular price </span>$299</s> <b><span class="sr">holiday price </span>$149.50</b><small>/mo</small></p>
       <p class="pp" data-list-price hidden><b>$299</b><small>/mo</small></p>
       <p class="pn" data-holiday-until="2026-12-31">50% off your first 6 months, then $299/mo</p>
       <p class="pd">Named exchanges, report scores and a weekly report. You run it, on demand.</p>
+      <div class="pfs">
+        <div class="pf">Full Supply Chain Health scan (deeper than the free preview)</div>
+        <div class="pf">Findings report with the missing exchanges named</div>
+        <div class="pf">Supply chain change detection each time you scan</div>
+        <div class="pf">Ad server CSV upload</div>
+        <div class="pf">Weekly report by email: your latest scan and what changed</div>
+        <div class="pf">Floor Optimization Index and the report-based Demand Diversity scores</div>
+      </div>
       <a class="btn dk" href="https://app.valadisse.com/signup?plan=starter" target="_blank">Get started</a>
     </article>
-    <article class="plan pro">
+    <article class="plan pro has-pf">
       <p class="hol" data-holiday-until="2026-12-31">Holiday price: ends Dec 31</p>
       <p class="pk">Pro</p>
       <p class="pp" data-holiday-until="2026-12-31"><s><span class="sr">Regular price </span>$799</s> <b><span class="sr">holiday price </span>$399.50</b><small>/mo</small></p>
       <p class="pp" data-list-price hidden><b>$799</b><small>/mo</small></p>
       <p class="pn" data-holiday-until="2026-12-31">50% off your first 6 months, then $799/mo</p>
-      <p class="pd">Everything in Starter, run for you, with scheduled rescans.</p>
+      <p class="pd">Everything in Starter, run for you: scheduled rescans, an email the day something changes, and Ellis, your AI yield assistant, for your questions.</p>
       <div class="pfs">
-        <div class="pf"><b>Ellis</b> <span class="ai-badge sm"><svg class="spark" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l1.9 5.6 5.6 1.9-5.6 1.9L12 17.5l-1.9-5.6L4.5 10l5.6-1.9z"/><path d="M19 15l.8 2.2 2.2.8-2.2.8L19 21l-.8-2.2-2.2-.8 2.2-.8z"/></svg>AI</span>your yield assistant: plain-English answers from your own data, tailored to your business</div>
+        <div class="pf"><b>Ellis</b> <span class="ai-badge sm"><svg class="spark" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l1.9 5.6 5.6 1.9-5.6 1.9L12 17.5l-1.9-5.6L4.5 10l5.6-1.9z"/><path d="M19 15l.8 2.2 2.2.8-2.2.8L19 21l-.8-2.2-2.2-.8 2.2-.8z"/></svg>AI</span>, your yield assistant: plain-English answers from your own data, tailored to your business</div>
+        <div class="pf"><b>Scheduled monitoring:</b> daily, weekly or monthly, your choice</div>
         <div class="pf"><b>Change alerts:</b> emailed the day your supply chain changes</div>
         <div class="pf"><b>Early access</b> to new features</div>
         <div class="pf"><b>Weekly market brief:</b> will tell you what changed in the market and what to do about it <p class="pf-s"><span class="meta-pill status-pill pill soon" title="Not live yet. Included in the plan when it ships.">Coming soon</span></p></div>
