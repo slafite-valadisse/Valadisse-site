@@ -6,7 +6,15 @@
     <atom:link href="https://valadisse.com/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <description>What evolves in adtech, and what it means for your inventory.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 11 Nov 2026 12:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 12:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Google's ad exchange is coming to your Prebid auction. Get ready by early 2027</title>
+      <link>https://valadisse.com/blog/googles-ad-exchange-is-coming-to-your-prebid-auction/</link>
+      <guid isPermaLink="true">https://valadisse.com/blog/googles-ad-exchange-is-coming-to-your-prebid-auction/</guid>
+      <pubDate>Thu, 03 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Market shifts</category>
+      <description>A court ordered Google to open its ad exchange to Prebid, and Prebid has started building a flipped auction. Here's what changes for independent publishers, and how to be ready by early 2027.</description>
+    </item>
     <item>
       <title>Buyers are buying from fewer places, and the shortlist is decided before the auction</title>
       <link>https://valadisse.com/blog/buyers-are-buying-from-fewer-places/</link>
