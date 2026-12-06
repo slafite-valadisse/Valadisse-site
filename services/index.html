@@ -1140,13 +1140,13 @@
   <section class="hm-demo-sec py-16" aria-label="Demo video">
     <div class="max-w-6xl mx-auto px-6">
       <!-- Demo video, 2026-12-06. To change it, replace /media/valadisse-demo.mp4 (same name); no code change.
-           The sound button shows only when the file has an audio track. -->
+           The sound button hides itself where the browser reports a silent file. -->
       <figure class="hm-demo" aria-label="Valadisse demo video, 41 seconds">
         <div class="hm-demo-frame">
           <video class="hm-demo-v" muted loop playsinline preload="none" poster="/media/valadisse-demo-poster.jpg" data-src="/media/valadisse-demo.mp4" aria-label="Valadisse demo video"></video>
           <div class="hm-demo-ctl">
             <button type="button" class="hm-demo-pp" aria-label="Pause video"><svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/></svg><svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></button>
-            <button type="button" class="hm-demo-snd" aria-pressed="false" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7l-1.1-1.1a3.4 3.4 0 0 0 0-4.8zM17.9 6.1a8.4 8.4 0 0 1 0 11.8l-1.1-1.1a6.8 6.8 0 0 0 0-9.6z"/></svg><span>Play with sound</span></button>
+            <button type="button" class="hm-demo-snd" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7l-1.1-1.1a3.4 3.4 0 0 0 0-4.8zM17.9 6.1a8.4 8.4 0 0 1 0 11.8l-1.1-1.1a6.8 6.8 0 0 0 0-9.6z"/></svg><span>Play with sound</span></button>
           </div>
         </div>
       </figure>
@@ -2208,7 +2208,7 @@
 /* Home demo video (2026-12-06). Loads only when it nears the screen, plays muted
    and looping while visible, pauses when scrolled away. Reduced-motion visitors
    get the poster and a play button instead of autoplay. The sound button appears
-   only once the browser reports an audio track, so a silent file shows no button. */
+   by default and hides where the browser reports the file has no audio track. */
 (function () {
   var v = document.querySelector('.hm-demo-v');
   if (!v) return;
@@ -2219,17 +2219,16 @@
   function load() { if (loaded) return; loaded = true; v.src = v.getAttribute('data-src'); v.load(); }
   function play() { load(); var r = v.play(); if (r && r.catch) r.catch(function () { sync(); }); }
   function sync() { var p = v.paused; pp.classList.toggle('is-paused', p); pp.setAttribute('aria-label', p ? 'Play video' : 'Pause video'); }
-  function hasAudio() {
-    if (typeof v.mozHasAudio === 'boolean') return v.mozHasAudio;
-    if (v.audioTracks && typeof v.audioTracks.length === 'number') return v.audioTracks.length > 0;
-    if (typeof v.webkitAudioDecodedByteCount === 'number') return v.webkitAudioDecodedByteCount > 0;
-    return true;
+  function noAudio() {
+    if (typeof v.mozHasAudio === 'boolean') return !v.mozHasAudio;
+    if (v.audioTracks && typeof v.audioTracks.length === 'number') return v.audioTracks.length === 0;
+    return false;
   }
   v.addEventListener('play', sync); v.addEventListener('pause', sync);
   v.addEventListener('timeupdate', function chk() {
     if (v.currentTime < 1) return;
     v.removeEventListener('timeupdate', chk);
-    if (hasAudio()) snd.hidden = false;
+    if (noAudio()) snd.hidden = true;
   });
   pp.addEventListener('click', function () { if (v.paused) { held = false; play(); } else { held = true; v.pause(); } });
   snd.addEventListener('click', function () {
