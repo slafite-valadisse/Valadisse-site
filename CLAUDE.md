@@ -1,9 +1,10 @@
 # Valadisse marketing site
 
 Static site, deployed by Netlify when `main` changes. `site-src/index.html` is the
-one source for Home, Services and Contact. How It Works is a section of
-Services (`/services/#how-it-works`, with the plans and prices); `/how-it-works/`
-301s there and the menu item points there (Stephan, 2026-11-25). `node scripts/build-blog.mjs`
+one source for Home, Services and Contact. How It Works is the loop section of
+Services (`/services/#how-it-works`, "One loop, four stages"); the plans and prices
+are `#plans` below it. `/how-it-works/` 301s there and the menu item points there
+(Stephan, 2026-11-25; anchor moved from the plans to the loop, 2026-12-06). `node scripts/build-blog.mjs`
 generates the blog and, through `scripts/build-pages.mjs`, the served pages:
 `index.html`, `services/` and `contact/`, each with its own title,
 description, canonical URL and JSON-LD (Organization on Home, FAQPage on Services,

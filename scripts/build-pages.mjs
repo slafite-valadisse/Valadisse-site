@@ -1,7 +1,7 @@
 // Site pages generator, called by scripts/build-blog.mjs (zero dependencies).
 //
 // site-src/index.html is the one source for Home, Services and Contact. How It
-// Works is a section of Services (/services/#how-it-works); /how-it-works/
+// Works is the loop section of Services (/services/#how-it-works); /how-it-works/
 // redirects there. Each generated file is that same one-page site, unchanged in
 // navigation and behavior (the top menu still switches sections in place with
 // showPage), but opening on its own section and carrying its own title,
