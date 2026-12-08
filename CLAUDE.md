@@ -14,6 +14,10 @@ in place, so never change the menu to get a page its URL. Output is committed;
 never edit the generated pages by hand. The Google Search Console verification value goes in
 `GOOGLE_SITE_VERIFICATION` in `scripts/build-pages.mjs`.
 
+Home's hero is the pinned headline, the canonical definition, then two short
+points: "Keeps watching" and Ellis with the AI pill (Stephan, 2026-12-08: Ellis-first,
+not buried in the paragraph). Keep the paragraph to the definition alone.
+
 The canonical definition (`CANONICAL_DEFINITION` in `scripts/build-pages.mjs`) is
 used verbatim on Home, on Services and in the Organization JSON-LD; check-claims
 pins it. The product lives in a
