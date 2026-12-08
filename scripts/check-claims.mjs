@@ -68,7 +68,7 @@ const BANNED = [
 // silent edit fails the build. Change these only together with CLAUDE.md.
 const REQUIRED = [
   ['services/index.html', 'Who this is for: Publishers running programmatic inventory declared in an ads.txt file. Engagements are scoped individually.'],
-  ['index.html', 'Ad supply chains keep changing. Valadisse keeps watching.'],
+  ['index.html', 'See how your ad inventory really sells, and what holds it back.'],
   ['index.html', CANONICAL_DEFINITION],
   ['services/index.html', CANONICAL_DEFINITION],
 ];
