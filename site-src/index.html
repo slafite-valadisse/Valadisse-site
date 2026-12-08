@@ -654,6 +654,23 @@
     @keyframes hmSweep { to { top: 100%; } }
     .hm-scan-foot { margin: 0; padding: 0 20px 16px; font: 11px/1.4 'DM Mono', monospace; color: #6B6A80; }
     @media (max-width: 420px) { .hm-scan-body { grid-template-columns: 1fr; justify-items: center; } .hm-rows { width: 100%; } }
+    /* Demo video band under the hero, 2026-12-06. Contained, centered player in a fixed 16:9 frame so the poster and video never shift the page. */
+    #page-home .hm-demo-sec { background: linear-gradient(180deg, var(--tint), var(--tint-2)); }
+    .hm-demo { margin: 0 auto; max-width: 920px; }
+    .hm-demo-frame { position: relative; aspect-ratio: 16 / 9; border-radius: 20px; overflow: hidden; background: #070033; box-shadow: var(--hm-lift); border: 1px solid rgba(7,0,51,.08); }
+    .hm-demo-v { display: block; width: 100%; height: 100%; object-fit: cover; }
+    .hm-demo-ctl { position: absolute; left: 14px; bottom: 14px; display: flex; gap: 8px; align-items: center; }
+    .hm-demo-ctl button { display: inline-flex; align-items: center; gap: 8px; height: 40px; border: 0; border-radius: 999px; cursor: pointer; background: rgba(7,0,51,.78); color: #fff; backdrop-filter: blur(6px); box-shadow: 0 4px 14px rgba(7,0,51,.25); font: 500 13px/1 'DM Sans', system-ui, sans-serif; transition: background .2s var(--hm-ease), transform .2s var(--hm-ease); }
+    .hm-demo-ctl button:hover { background: #070033; transform: translateY(-1px); }
+    .hm-demo-ctl button:focus-visible { outline: 2px solid #FF6632; outline-offset: 2px; }
+    .hm-demo-ctl svg { width: 16px; height: 16px; fill: currentColor; flex: none; }
+    .hm-demo-snd { padding: 0 16px 0 12px; }
+    .hm-demo-snd svg { color: #FF6632; }
+    .hm-demo-snd[hidden] { display: none; }
+    .hm-demo-pp { width: 40px; justify-content: center; padding: 0; }
+    .hm-demo-pp .i-play, .hm-demo-pp.is-paused .i-pause { display: none; }
+    .hm-demo-pp.is-paused .i-play { display: block; }
+    @media (max-width: 480px) { .hm-demo-frame { border-radius: 14px; } .hm-demo-ctl { left: 10px; bottom: 10px; } .hm-demo-ctl button { height: 36px; font-size: 12px; } .hm-demo-pp { width: 36px; } }
     /* Cards with lift, as on Services */
     .hm-card { position: relative; background: #fff; border-radius: 18px; padding: 28px; box-shadow: var(--hm-shadow); border: 1px solid rgba(7,0,51,.06); transition: transform .3s var(--hm-ease), box-shadow .3s var(--hm-ease); overflow: hidden; }
     .hm-card::before { content: ''; position: absolute; left: 0; right: 0; top: 0; height: 3px; background: linear-gradient(90deg, #FBAC41, #FF6632); transform: scaleX(0); transform-origin: left; transition: transform .45s var(--hm-ease); }
@@ -1120,6 +1137,23 @@
         <figcaption class="hm-scan-foot">Illustrative example. Your scan shows your own results.</figcaption>
       </figure>
       </div>
+    </div>
+  </section>
+
+  <!-- Demo video, its own band under the hero (no grid texture), 2026-12-06. Contained player, 920px max. -->
+  <section class="hm-demo-sec py-16" aria-label="Demo video">
+    <div class="max-w-6xl mx-auto px-6">
+      <!-- Demo video, 2026-12-06. To change it, replace /media/valadisse-demo.mp4 (same name); no code change.
+           The sound button hides itself where the browser reports a silent file. -->
+      <figure class="hm-demo" aria-label="Valadisse demo video, 41 seconds">
+        <div class="hm-demo-frame">
+          <video class="hm-demo-v" muted loop playsinline preload="none" poster="/media/valadisse-demo-poster.jpg" data-src="/media/valadisse-demo.mp4" aria-label="Valadisse demo video"></video>
+          <div class="hm-demo-ctl">
+            <button type="button" class="hm-demo-pp" aria-label="Pause video"><svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/></svg><svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></button>
+            <button type="button" class="hm-demo-snd" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7l-1.1-1.1a3.4 3.4 0 0 0 0-4.8zM17.9 6.1a8.4 8.4 0 0 1 0 11.8l-1.1-1.1a6.8 6.8 0 0 0 0-9.6z"/></svg><span>Play with sound</span></button>
+          </div>
+        </div>
+      </figure>
     </div>
   </section>
 
@@ -2176,6 +2210,53 @@
 
 </script>
  
+<script>
+/* Home demo video (2026-12-06). Loads only when it nears the screen, plays muted
+   and looping while visible, pauses when scrolled away. Reduced-motion visitors
+   get the poster and a play button instead of autoplay. The sound button appears
+   by default and hides where the browser reports the file has no audio track. */
+(function () {
+  var v = document.querySelector('.hm-demo-v');
+  if (!v) return;
+  var pp = document.querySelector('.hm-demo-pp'), snd = document.querySelector('.hm-demo-snd');
+  var sndLabel = snd.querySelector('span');
+  var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var loaded = false, held = reduce, inView = false;
+  function load() { if (loaded) return; loaded = true; v.src = v.getAttribute('data-src'); v.load(); }
+  function play() { load(); var r = v.play(); if (r && r.catch) r.catch(function () { sync(); }); }
+  function sync() { var p = v.paused; pp.classList.toggle('is-paused', p); pp.setAttribute('aria-label', p ? 'Play video' : 'Pause video'); }
+  function noAudio() {
+    if (typeof v.mozHasAudio === 'boolean') return !v.mozHasAudio;
+    if (v.audioTracks && typeof v.audioTracks.length === 'number') return v.audioTracks.length === 0;
+    return false;
+  }
+  v.addEventListener('play', sync); v.addEventListener('pause', sync);
+  v.addEventListener('timeupdate', function chk() {
+    if (v.currentTime < 1) return;
+    v.removeEventListener('timeupdate', chk);
+    if (noAudio()) snd.hidden = true;
+  });
+  pp.addEventListener('click', function () { if (v.paused) { held = false; play(); } else { held = true; v.pause(); } });
+  snd.addEventListener('click', function () {
+    var on = v.muted;
+    v.muted = !on;
+    snd.setAttribute('aria-pressed', on ? 'true' : 'false');
+    sndLabel.textContent = on ? 'Mute' : 'Play with sound';
+    if (on) { v.currentTime = 0; held = false; play(); }
+  });
+  if ('IntersectionObserver' in window) {
+    new IntersectionObserver(function (es) {
+      es.forEach(function (e) {
+        inView = e.isIntersecting;
+        if (inView) { load(); if (!held) play(); }
+        else if (!v.paused) v.pause();
+      });
+    }, { rootMargin: '200px 0px' }).observe(v);
+  } else { load(); if (!held) play(); }
+  sync();
+})();
+</script>
+
 <script>
 /* Outreach links (2026-12-01). An outreach email can link here with
    ?r=<tag>&domain=<their site>. Pass both on to every free-scan link, so the
