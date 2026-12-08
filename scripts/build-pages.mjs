@@ -42,7 +42,7 @@ export const PAGES = [
     path: '/services/',
     title: 'Services | Valadisse ad monetization diagnostics',
     description:
-      'What the free scan shows, what Starter and Pro add and cost, Ellis, the AI yield assistant in Pro, and Advisory scoped by engagement.',
+      'What the free scan shows, what Starter and Pro add and cost, Ellis, the AI yield assistant, and Advisory scoped by engagement.',
   },
   {
     id: 'contact',
