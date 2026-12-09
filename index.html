@@ -650,7 +650,7 @@
     .hm-scan-foot { margin: 0; padding: 0 20px 16px; font: 11px/1.4 'DM Mono', monospace; color: #6B6A80; }
     @media (max-width: 420px) { .hm-scan-body { grid-template-columns: 1fr; justify-items: center; } .hm-rows { width: 100%; } }
     /* Demo video band under the hero, 2026-12-06. Contained, centered player in a fixed 16:9 frame so the poster and video never shift the page. */
-    #page-home .hm-demo-sec { background: linear-gradient(180deg, var(--tint), var(--tint-2)); }
+    #page-home .hm-demo-sec { background: linear-gradient(180deg, var(--tint), var(--tint-2)); scroll-margin-top: 80px; }
     .hm-demo { margin: 0 auto; max-width: 920px; }
     .hm-demo-frame { position: relative; aspect-ratio: 16 / 9; border-radius: 20px; overflow: hidden; background: #070033; box-shadow: var(--hm-lift); border: 1px solid rgba(7,0,51,.08); }
     .hm-demo-v { display: block; width: 100%; height: 100%; object-fit: cover; }
@@ -1136,7 +1136,7 @@
   </section>
 
   <!-- Demo video, its own band under the hero (no grid texture), 2026-12-06. Contained player, 920px max. -->
-  <section class="hm-demo-sec py-16" aria-label="Demo video">
+  <section class="hm-demo-sec py-16" id="demo" aria-label="Demo video">
     <div class="max-w-6xl mx-auto px-6">
       <!-- Demo video, 2026-12-06. To change it, replace /media/valadisse-demo.mp4 (same name); no code change.
            The sound button hides itself where the browser reports a silent file. -->
@@ -1873,6 +1873,17 @@
     const id = location.hash.slice(1);
     if (id === 'stays-current') goToStaysCurrent();
     else if (id === 'how-it-works') showPage('services', 'how-it-works');
+    else if (id === 'demo') {
+      // Outreach emails link to /#demo: land with the video in view, below the sticky menu.
+      const goDemo = () => {
+        const el = document.getElementById('demo'), nav = document.getElementById('site-nav');
+        if (!el || !document.getElementById('page-home').classList.contains('active')) return;
+        if (nav) el.style.scrollMarginTop = nav.offsetHeight + 'px';
+        el.scrollIntoView({ block: 'start' });
+      };
+      goDemo();
+      window.addEventListener('load', goDemo, { once: true });
+    }
     else if (id && pageMeta[id]) showPage(id);
   });
   window.addEventListener('popstate', () => {
