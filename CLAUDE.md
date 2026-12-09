@@ -1,9 +1,10 @@
 # Valadisse marketing site
 
 Static site, deployed by Netlify when `main` changes. `site-src/index.html` is the
-one source for Home, Services and Contact. How It Works is a section of
-Services (`/services/#how-it-works`, with the plans and prices); `/how-it-works/`
-301s there and the menu item points there (Stephan, 2026-11-25). `node scripts/build-blog.mjs`
+one source for Home, Services and Contact. How It Works is the loop section of
+Services (`/services/#how-it-works`, "One loop, four stages"); the plans and prices
+are `#plans` below it. `/how-it-works/` 301s there and the menu item points there
+(Stephan, 2026-11-25; anchor moved from the plans to the loop, 2026-12-06). `node scripts/build-blog.mjs`
 generates the blog and, through `scripts/build-pages.mjs`, the served pages:
 `index.html`, `services/` and `contact/`, each with its own title,
 description, canonical URL and JSON-LD (Organization on Home, FAQPage on Services,
@@ -12,6 +13,14 @@ opening on its own section; the top menu is unchanged and still switches section
 in place, so never change the menu to get a page its URL. Output is committed;
 never edit the generated pages by hand. The Google Search Console verification value goes in
 `GOOGLE_SITE_VERIFICATION` in `scripts/build-pages.mjs`.
+
+Home's hero is the pinned headline, the canonical definition, then two short
+points: "Keeps watching" and Ellis with the AI pill (Stephan, 2026-12-08: Ellis-first,
+not buried in the paragraph). Keep the paragraph to the definition alone.
+
+Services plan cards: every card uses bold bullet titles (Stephan, 2026-12-08). The
+revenue-share callout under the cards matches the app pricing page's EvidenceCallout
+word for word, including its two source links; change both together.
 
 The canonical definition (`CANONICAL_DEFINITION` in `scripts/build-pages.mjs`) is
 used verbatim on Home, on Services and in the Organization JSON-LD; check-claims

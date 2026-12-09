@@ -168,6 +168,7 @@
 #page-services .core{padding:28px 26px;min-height:196px;justify-content:center}
 #page-services .flabel{font-size:10.5px}}
 #page-services .plans{padding-block:56px 8px;scroll-margin-top:80px}
+#page-services .loop{scroll-margin-top:80px}
 #page-services .pgrid{display:grid;gap:14px;margin-top:22px}
 @media(min-width:700px){#page-services .pgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(min-width:1080px){#page-services .pgrid{grid-template-columns:repeat(4,minmax(0,1fr))}}
@@ -194,6 +195,13 @@
 #page-services .plan .pf .ai-badge.sm{margin:0 4px 0 2px;vertical-align:1px}
 #page-services .plan .pf-s{display:inline;margin:0 0 0 2px}
 #page-services .plan .pf-s .pill.soon{font-size:10px;padding:3px 7px;vertical-align:1px}
+#page-services .rs-call{margin:28px 0 0;border-left:4px solid var(--orange);background:rgba(255,102,50,.06);border-radius:0 10px 10px 0;padding:24px 28px}
+#page-services .rs-call .rs-1{margin:0;font-size:19px;font-weight:600;line-height:1.35;color:var(--navy)}
+#page-services .rs-call .rs-2{margin:10px 0 0;font-size:15.5px;line-height:1.55;color:var(--navy)}
+#page-services .rs-call b{color:var(--orange);font-weight:700}
+#page-services .rs-call a{color:inherit;text-decoration:underline;text-decoration-color:rgba(7,0,51,.3);text-underline-offset:4px}
+#page-services .rs-call a:hover{color:var(--orange)}
+@media (max-width:640px){#page-services .rs-call{padding:18px 18px}#page-services .rs-call .rs-1{font-size:17px}}
 #page-services .def{padding-block:24px 8px}
 #page-services .def .box{display:grid;gap:10px;max-width:860px}
 #page-services .def p.lead{color:var(--navy);font-size:clamp(16px,1.6vw,18px)}
@@ -630,6 +638,16 @@
     #page-home .hero-section::before { width: 760px; height: 760px; top: -260px; right: -220px; background: radial-gradient(circle, rgba(255,102,50,.16), transparent 65%); animation: hmBreathe 7s ease-in-out infinite; }
     @keyframes hmBreathe { 50% { opacity: .6; transform: scale(.96); } }
     .hm-hero-grid { display: grid; gap: 40px; align-items: center; }
+    #page-home .ai-badge { display: inline-flex; align-items: center; gap: 5px; font: 500 10px/1 "DM Mono", monospace; letter-spacing: .1em; color: #fff; background: linear-gradient(135deg, #FF6632, #8B5CF6); padding: 5px 9px 5px 7px; border-radius: 999px; white-space: nowrap; }
+    #page-home .ai-badge .spark { width: 11px; height: 11px; fill: currentColor; }
+    #page-home .hm-points { list-style: none; margin: 0 0 32px; padding: 0; display: grid; gap: 12px; max-width: 40rem; }
+    #page-home .hm-points li { display: flex; align-items: flex-start; gap: 12px; font-size: 16px; line-height: 1.5; color: var(--ink, #070033); }
+    #page-home .hm-points .mk { flex: 0 0 auto; margin-top: 2px; }
+    #page-home .hm-points .dot { width: 46px; display: flex; justify-content: center; padding-top: 6px; }
+    #page-home .hm-points .dot i { width: 9px; height: 9px; border-radius: 50%; background: #FF6632; box-shadow: 0 0 0 4px rgba(255,102,50,.18); }
+    #page-home .hm-points b { font-weight: 600; }
+    #page-home .hm-points .sub { color: #55546A; }
+    #page-home .hm-card h3 .ai-badge { margin-left: 8px; vertical-align: 4px; }
     @media (min-width: 1024px) { .hm-hero-grid { grid-template-columns: minmax(0,1.2fr) minmax(0,.8fr); gap: 48px; } }
     /* Example scan card */
     .hm-scan { background: rgba(255,255,255,.94); backdrop-filter: blur(6px); border-radius: 20px; box-shadow: var(--hm-lift); border: 1px solid rgba(7,0,51,.06); overflow: hidden; max-width: 400px; width: 100%; }
@@ -1119,7 +1137,11 @@
       <div class="max-w-3xl">
         <p class="eyebrow mb-6 reveal">Ad Monetization Diagnostics</p>
         <h1 class="font-serif text-4xl md:text-5xl lg:text-6xl text-ink leading-tight mb-6 reveal reveal-delay-1">See how your ad inventory really sells,<em class="text-accent not-italic"> and what holds it back.</em></h1>
-        <p class="text-lg text-muted mb-10 max-w-2xl leading-relaxed reveal reveal-delay-2">Valadisse is a diagnostic service for independent digital publishers. It shows why ad inventory is being filtered out of buyer demand and what to fix.</p>
+        <p class="text-lg text-muted mb-6 max-w-2xl leading-relaxed reveal reveal-delay-2">Valadisse is a diagnostic service for independent digital publishers. It shows why ad inventory is being filtered out of buyer demand and what to fix.</p>
+        <ul class="hm-points reveal reveal-delay-2">
+          <li><span class="mk dot" aria-hidden="true"><i></i></span><span><b>Keeps watching</b> <span class="sub">as your ad partners, buyers and platforms change.</span></span></li>
+          <li><span class="mk ai-badge"><svg class="spark" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l1.9 5.6 5.6 1.9-5.6 1.9L12 17.5l-1.9-5.6L4.5 10l5.6-1.9z"/><path d="M19 15l.8 2.2 2.2.8-2.2.8L19 21l-.8-2.2-2.2-.8 2.2-.8z"/></svg>AI</span><span><b>Ellis</b>, <span class="sub">your yield assistant, works like the in-house analyst enterprise publishers rely on.</span></span></li>
+        </ul>
         <div class="flex flex-col sm:flex-row gap-4 items-start reveal reveal-delay-3">
           <a href="https://app.valadisse.com/scan" target="_blank" class="btn-primary pulse">Run Your Free Scan →</a>
         </div>
@@ -1164,14 +1186,14 @@
   <section class="xp" id="explainer" aria-label="How your ad setup looks to buyers">
     <div class="max-w-6xl mx-auto px-6">
       <div class="xp-tabs" role="tablist" aria-label="Steps" hidden>
-        <button type="button" role="tab" data-go="1" aria-selected="true">1. What most publishers see</button>
+        <button type="button" role="tab" data-go="1" aria-selected="true">1. What reports show</button>
         <button type="button" role="tab" data-go="2" aria-selected="false">2. What can stay hidden</button>
         <button type="button" role="tab" data-go="3" aria-selected="false">3. How Valadisse helps</button>
       </div>
 
       <div class="xp-step s1" data-step="1" role="tabpanel">
         <div class="xp-head">
-          <p class="xp-eb">What most publishers see</p>
+          <p class="xp-eb">What reports show</p>
           <h2>Ads are running and the payments arrive.</h2>
           <p>For most independent publishers, reports look normal and nothing gets flagged.</p>
         </div>
@@ -1184,22 +1206,22 @@
           <div class="xp-node n-buy xp-down"><b>Buyers</b><small>Decide what to pay.</small><div class="chip ok"><i>Looks fine</i>Buyers are paying.</div></div>
           <div class="xp-node n-rev pay"><div class="rv-copy"><span class="rv-k">Your revenue</span><span class="rv-t">Revenue arrives. It looks complete.</span><span class="rv-tag ok"><i>Looks fine</i>Your reports agree.</span></div><svg class="rv-bars" viewBox="0 0 120 56" aria-hidden="true"><rect x="4" y="22" width="16" height="34" rx="3"/><rect x="28" y="20" width="16" height="36" rx="3"/><rect x="52" y="23" width="16" height="33" rx="3"/><rect x="76" y="21" width="16" height="35" rx="3"/><rect x="100" y="22" width="16" height="34" rx="3"/></svg></div>
         </div>
-        <div class="xp-foot"><button type="button" class="xp-next" data-go="2">What is hard to see?</button></div>
+        <div class="xp-foot"><button type="button" class="xp-next" data-go="2">What stays hidden?</button></div>
       </div>
 
       <div class="xp-step" data-step="2" role="tabpanel">
         <div class="xp-head">
           <p class="xp-eb">What can stay hidden</p>
           <h2>Running is not the same as being found.</h2>
-          <p>Buyers can only bid on ad space they can find and verify. Gaps are common, easy to miss, and can shrink the demand that reaches a site.</p>
+          <p>Buyers can only bid on ad space they can find and verify. Gaps are common and can shrink the demand that reaches a site.</p>
         </div>
         <div class="xp-stage">
-          <div class="xp-node n-dash"><span class="pin bad">2</span><b>Your reports</b><small>What you check each month.</small><div class="chip bad"><i>Hard to see</i>Reports show what sold, not what never received a bid.</div></div>
-          <div class="xp-node n-ads"><span class="pin bad">1</span><b>Your ads.txt file</b><small>The public list of who may sell your ad space.</small><div class="chip bad"><i>Hard to see</i>Buyers check this list before they bid. Gaps can quietly turn them away.</div></div>
-          <div class="xp-node n-ghost off"><b>Buyers who may not bid</b><small>When a path is missing from ads.txt.</small><div class="chip bad"><i>Hard to see</i>If they cannot verify a seller, they move on, and no report shows it.</div></div>
+          <div class="xp-node n-dash"><span class="pin bad">2</span><b>Your reports</b><small>What you check each month.</small><div class="chip bad"><i>Easy to miss</i>Reports show what sold, not what never received a bid.</div></div>
+          <div class="xp-node n-ads"><span class="pin bad">1</span><b>Your ads.txt file</b><small>The public list of who may sell your ad space.</small><div class="chip bad"><i>Easy to miss</i>Buyers check this list before they bid. Gaps can quietly turn them away.</div></div>
+          <div class="xp-node n-ghost off"><b>Buyers who may not bid</b><small>When a path is missing from ads.txt.</small><div class="chip bad"><i>Easy to miss</i>If they cannot verify a seller, they move on, and no report shows it.</div></div>
           <div class="xp-node n-site xp-arrow"><b>Your site</b><small>Visitors load pages with ads.</small><div class="chip ok"><i>Looks fine</i>Pages load and ads show.</div></div>
           <div class="xp-node n-server xp-arrow"><b>Your ad server</b><small>Decides which ad shows.</small><div class="chip ok"><i>Looks fine</i>Requests still fill.</div></div>
-          <div class="xp-node n-net xp-arrow"><span class="pin bad">3</span><b>Ad networks</b><small>Connect you to buyers.</small><div class="chip bad"><i>Hard to see</i>Some premium demand may not reach you at all.</div></div>
+          <div class="xp-node n-net xp-arrow"><span class="pin bad">3</span><b>Ad networks</b><small>Connect you to buyers.</small><div class="chip bad"><i>Easy to miss</i>Some premium demand may not reach you at all.</div></div>
           <div class="xp-node n-buy xp-down"><b>Buyers</b><small>Decide what to pay.</small><div class="chip ok"><i>Looks fine</i>Buyers who find you pay.</div></div>
           <div class="xp-node n-rev pay"><div class="rv-copy"><span class="rv-k">Your revenue</span><span class="rv-t">Revenue may be lower than it could be, and no report says so.</span><span class="rv-tag bad"><i>The cost</i>Missed bids don&rsquo;t show up in reports.</span></div><svg class="rv-bars gap" viewBox="0 0 120 56" aria-hidden="true"><rect class="could" x="4" y="6" width="16" height="50" rx="3"/><rect class="could" x="28" y="4" width="16" height="52" rx="3"/><rect class="could" x="52" y="5" width="16" height="51" rx="3"/><rect class="could" x="76" y="3" width="16" height="53" rx="3"/><rect class="could" x="100" y="4" width="16" height="52" rx="3"/><rect x="4" y="22" width="16" height="34" rx="3"/><rect x="28" y="20" width="16" height="36" rx="3"/><rect x="52" y="23" width="16" height="33" rx="3"/><rect x="76" y="21" width="16" height="35" rx="3"/><rect x="100" y="22" width="16" height="34" rx="3"/></svg></div>
         </div>
@@ -1214,13 +1236,13 @@
         </div>
         <div class="xp-stage">
           <div class="xp-node n-dash hub"><span class="hub-k">Valadisse</span><span class="hub-t">Reads from outside. Changes nothing.</span><span class="hub-s">Findings in plain English.</span></div>
-          <div class="xp-node n-ads"><span class="pin fix">1</span><b>Your ads.txt file</b><small>The public list of who may sell your ad space.</small><div class="chip fix"><i>Free scan</i>A Health Score for how buyers see your supply chain.</div></div>
+          <div class="xp-node n-ads"><span class="pin fix">1</span><b>Your ads.txt file</b><small>The public list of who may sell your ad space.</small><div class="chip fix"><i>Free scan</i>A Health Score for your supply chain, from the buyer&rsquo;s side.</div></div>
           <div class="xp-node n-ghost on"><b>Buyers who can bid</b><small>Now listed in your ads.txt.</small><div class="chip ok"><i>Once fixed</i>They can find and verify you.</div></div>
           <div class="xp-node n-site xp-arrow"><b>Your site</b><small>Visitors load pages with ads.</small><div class="chip ok"><i>No change</i>Nothing to install.</div></div>
           <div class="xp-node n-server xp-arrow"><span class="pin fix">2</span><b>Your ad server</b><small>Decides which ad shows.</small><div class="chip fix"><i>Starter</i>Shows where your earnings fall short.</div></div>
           <div class="xp-node n-net xp-arrow"><span class="pin fix">3</span><b>Ad networks</b><small>Connect you to buyers.</small><div class="chip fix"><i>Free scan, then Starter</i>How many premium exchanges are missing. Starter names them.</div></div>
           <div class="xp-node n-buy xp-down"><b>Buyers</b><small>Decide what to pay.</small><div class="chip ok"><i>The result</i>More can compete for each impression.</div></div>
-          <div class="xp-node n-rev pay"><div class="rv-copy"><span class="rv-k">Your revenue</span><span class="rv-t">More of your inventory can reach buyers who pay for it.</span><span class="rv-tag fix"><i>Every rescan</i>Each fix is checked at the next scan.</span></div><svg class="rv-bars up" viewBox="0 0 120 56" aria-hidden="true"><rect x="4" y="22" width="16" height="34" rx="3"/><rect x="28" y="18" width="16" height="38" rx="3"/><rect x="52" y="13" width="16" height="43" rx="3"/><rect x="76" y="9" width="16" height="47" rx="3"/><rect x="100" y="4" width="16" height="52" rx="3"/></svg></div>
+          <div class="xp-node n-rev pay"><div class="rv-copy"><span class="rv-k">Your revenue</span><span class="rv-t">More of your inventory can reach buyers who pay for it.</span><span class="rv-tag fix"><i>Every rescan</i>Fixes are confirmed and new gaps caught.</span></div><svg class="rv-bars up" viewBox="0 0 120 56" aria-hidden="true"><rect x="4" y="22" width="16" height="34" rx="3"/><rect x="28" y="18" width="16" height="38" rx="3"/><rect x="52" y="13" width="16" height="43" rx="3"/><rect x="76" y="9" width="16" height="47" rx="3"/><rect x="100" y="4" width="16" height="52" rx="3"/></svg></div>
         </div>
         <div class="xp-foot xp-cta">
           <a href="https://app.valadisse.com/scan" target="_blank" class="btn-primary">Run Your Free Scan →</a>
@@ -1237,13 +1259,13 @@
       <div class="grid md:grid-cols-3 gap-6">
         <div class="hm-card reveal reveal-delay-1">
           <span class="hm-num">01</span>
-          <h3 class="font-serif text-xl text-ink mb-3">Sees what buyers see</h3>
-          <p class="text-muted leading-relaxed text-sm">Valadisse reads your supply chain from the outside, across every seller you declare.</p>
+          <h3 class="font-serif text-xl text-ink mb-3">Ellis<span class="ai-badge"><svg class="spark" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l1.9 5.6 5.6 1.9-5.6 1.9L12 17.5l-1.9-5.6L4.5 10l5.6-1.9z"/><path d="M19 15l.8 2.2 2.2.8-2.2.8L19 21l-.8-2.2-2.2-.8 2.2-.8z"/></svg>AI</span></h3>
+          <p class="text-muted leading-relaxed text-sm">Answers your questions in plain English from your own scores and reports, the kind of yield support enterprise publishers have in house.</p>
         </div>
         <div class="hm-card reveal reveal-delay-2">
           <span class="hm-num">02</span>
-          <h3 class="font-serif text-xl text-ink mb-3">Built on your own data</h3>
-          <p class="text-muted leading-relaxed text-sm">Findings come from your ads.txt file and, on Starter, your own ad server export. No generic checklist.</p>
+          <h3 class="font-serif text-xl text-ink mb-3">Keeps pace with change</h3>
+          <p class="text-muted leading-relaxed text-sm">Partners come and go and buyers shift spend. Every rescan is compared with the last, and on Pro a change is emailed the day it shows up.</p>
         </div>
         <div class="hm-card reveal reveal-delay-3">
           <span class="hm-num">03</span>
@@ -1251,6 +1273,7 @@
           <p class="text-muted leading-relaxed text-sm">Flat monthly plans. No revenue share and no platform ties, so every finding serves your yield.</p>
         </div>
       </div>
+      <p class="font-mono text-xs text-muted mt-8 reveal"><a href="/services/" onclick="return showPage('services')" class="underline hover:text-accent">All services and plans</a>. Need hands-on help? <a href="/services/#advisory" onclick="return showPage('services','advisory')" class="underline hover:text-accent">Advisory engagements</a> are scoped individually.</p>
     </div>
   </section>
 
@@ -1269,48 +1292,12 @@
     </div>
   </section>
 
-  <!-- What You Get: one card per Services stage; the detail lives on Services. -->
-  <section class="py-16" aria-label="What you get">
-    <div class="max-w-6xl mx-auto px-6">
-      <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-4 reveal">
-        <div>
-          <p class="eyebrow mb-3">What You Get</p>
-          <h2 class="font-serif text-3xl text-ink">From first scan to ongoing watch.</h2>
-        </div>
-        <a href="/services/" onclick="return showPage('services')" class="btn-ghost">See all services →</a>
-      </div>
-      <div class="hm-journey grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
-        <a href="/services/" onclick="return showPage('services')" class="service-tile reveal reveal-delay-1">
-          <p class="font-mono text-[10px] uppercase tracking-widest text-accent mb-2">01 See &middot; Free scan, Starter</p>
-          <h3 class="font-sans font-semibold text-ink text-sm mb-2">What buyers see</h3>
-          <p class="text-muted text-sm leading-relaxed">Your supply chain as buyers see it, the missing exchanges by name, and what changed since your last scan.</p>
-        </a>
-        <a href="/services/" onclick="return showPage('services')" class="service-tile reveal reveal-delay-2">
-          <p class="font-mono text-[10px] uppercase tracking-widest text-accent mb-2">02 Understand &middot; Starter</p>
-          <h3 class="font-sans font-semibold text-ink text-sm mb-2">What it costs</h3>
-          <p class="text-muted text-sm leading-relaxed">Your ad server export turned into revenue trends and two scores.</p>
-        </a>
-        <a href="/services/" onclick="return showPage('services')" class="service-tile reveal reveal-delay-3">
-          <p class="font-mono text-[10px] uppercase tracking-widest text-accent mb-2">03 Act &middot; Pro<span class="new-pill" data-shipped="2026-11-25" hidden>New</span></p>
-          <h3 class="font-sans font-semibold text-ink text-sm mb-2">What to do next</h3>
-          <p class="text-muted text-sm leading-relaxed">Ellis, your AI yield assistant, answers plain-English questions about your own scores and uploaded data.</p>
-        </a>
-        <a href="/services/" onclick="return showPage('services')" class="service-tile reveal reveal-delay-4">
-          <p class="font-mono text-[10px] uppercase tracking-widest text-accent mb-2">04 Stay ahead &middot; Pro<span class="new-pill" data-shipped="2026-11-21" hidden>New</span></p>
-          <h3 class="font-sans font-semibold text-ink text-sm mb-2">What changed</h3>
-          <p class="text-muted text-sm leading-relaxed">Rescans on your schedule, and an email the day your supply chain changes. Nothing to remember.</p>
-        </a>
-      </div>
-      <p class="font-mono text-xs text-muted mt-6 reveal">Need hands-on help? <a href="/services/#advisory" onclick="return showPage('services','advisory')" class="underline hover:text-accent">Advisory engagements</a> are scoped individually.</p>
-    </div>
-  </section>
-
   <!-- Why Valadisse exists (home only). Unsigned by design. -->
   <section class="py-14 border-t border-rule" aria-label="Why Valadisse exists">
     <div class="max-w-6xl mx-auto px-6">
       <div class="max-w-3xl mx-auto positioning-bar reveal">
         <h2 class="font-serif text-2xl md:text-3xl text-ink mb-4">Why Valadisse exists.</h2>
-        <p class="text-muted leading-relaxed">Valadisse was built on more than a decade of sell-side work with publishers. Independent publishers depend on platforms whose managed services are built around the platform&rsquo;s own revenue, and they rarely get a clear view of what buyers can and cannot see. Valadisse gives them that view.</p>
+        <p class="text-muted leading-relaxed">Valadisse was built on more than a decade of sell-side work with publishers. Independent publishers depend on platforms whose managed services are built around the platform&rsquo;s own revenue, and they rarely get a clear view of how buyers treat their inventory, or of how that moves from one month to the next. Valadisse gives them that view and keeps it current.</p>
       </div>
     </div>
   </section>
@@ -1319,7 +1306,7 @@
   <section class="py-16 bg-ink hm-cta" aria-label="Call to action">
     <div class="max-w-6xl mx-auto px-6 text-center">
       <h2 class="font-serif text-3xl md:text-4xl text-white mb-4">Are buyers skipping your ad space?</h2>
-      <p class="text-white/60 mb-8">The free scan checks your site the way buyers do and shows your Health Score and how many premium exchanges are missing.</p>
+      <p class="text-white/60 mb-8">The free scan shows where your supply chain stands today. A plan keeps it in check from there.</p>
       <a href="https://app.valadisse.com/scan" target="_blank" class="btn-primary">Run Your Free Scan →</a>
       <p class="font-mono text-xs text-white/40 mt-4">Free. No signup. Results in seconds.</p>
     </div>
@@ -1343,14 +1330,14 @@
   <div class="inner">
     <p class="eb">Services</p>
     <h2 data-h1>Every yield signal, connected. <span>Each finding feeds the next.</span></h2>
-    <p class="lead">Valadisse checks what buyers see against what you earn, and shows what to fix.</p>
+    <p class="lead">Valadisse checks what buyers find against what you earn and keeps checking as things change. Ellis, your AI yield assistant, turns it into plain-English answers.</p>
     <a class="btn" href="https://app.valadisse.com/scan" target="_blank">Run Your Free Scan →</a>
     <small>Free. No signup. Results in seconds.</small>
 
     <div class="flow" id="flow">
       <svg class="flow-svg" id="flowSvg" aria-hidden="true"></svg>
       <div class="fcol" data-side="in">
-        <div class="fnode" data-label="buyers' view"><b>ads.txt and sellers data</b><span class="d">As buyers see it</span></div>
+        <div class="fnode" data-label="buyers' view"><b>ads.txt and sellers data</b><span class="d">As buyers read it</span></div>
         <div class="fnode" data-label="your earnings"><b>Your ad server export</b><span class="d">What you actually earned</span></div>
         <div class="fnode" data-label="every rescan"><b>Rescan schedule</b><span class="d">Daily, weekly or monthly</span></div>
       </div>
@@ -1368,8 +1355,8 @@
   </div>
 </header>
 
-<section class="loop"><div class="inner">
-  <div class="posit"><p>One loop, four stages. <span>Starter runs it on demand. Pro runs it for you.</span></p></div>
+<section class="loop" id="how-it-works" aria-label="How it works"><div class="inner">
+  <div class="posit"><p>One loop, four stages, run again as things change. <span>Starter runs it on demand. Pro runs it for you.</span></p></div>
   <div class="pills legend"><span class="pill">Starter</span><span class="pill pro">Pro</span></div>
 
   <div class="grid2">
@@ -1377,13 +1364,13 @@
       <div class="rail" aria-hidden="true"><i id="railFill"></i></div>
       <section class="stage" data-stage="0">
   <div class="sdot" aria-hidden="true">01</div>
-  <div class="shead"><p class="eb">Stage 01 &middot; See</p><h3>What do buyers see?</h3><p class="i">Where inventory is filtered out of demand, and what changed.</p></div>
+  <div class="shead"><p class="eb">Stage 01 &middot; Check</p><h3>Where do you stand with buyers?</h3><p class="i">Inventory filtered out of demand, and what changed.</p></div>
   
   <div class="cards"><article class="card">
   <button class="chead" type="button" aria-expanded="false" aria-controls="svc-cd1">
     <span class="pills"><span class="pill">Free scan</span><span class="pill">Starter</span></span>
     <span class="ctitle">Supply Chain Health scan</span>
-    <span class="chook">How buyers see your supply chain, as one Health Score.</span>
+    <span class="chook">Your supply chain from the buyer&rsquo;s side, as one Health Score.</span>
     <span class="cmore">Details</span>
   </button>
   <div class="cdetail" id="svc-cd1"><div><div class="pad">
@@ -1421,7 +1408,7 @@
   </div></div></div>
 </article></div>
 </section>
-<div class="link"><span>what buyers see, checked against what you earned</span></div>
+<div class="link"><span>what buyers find, checked against what you earned</span></div>
 <section class="stage" data-stage="1">
   <div class="sdot" aria-hidden="true">02</div>
   <div class="shead"><p class="eb">Stage 02 &middot; Understand</p><h3>What is it costing?</h3><p class="i">Your ad server export turns findings into real numbers.</p></div>
@@ -1463,7 +1450,7 @@
   <div class="ai-grid">
     <div>
       <h4>Ellis</h4>
-      <p class="ai-sub">Your yield assistant, built by Valadisse.</p>
+      <p class="ai-sub">Works like the in-house yield analyst enterprise publishers rely on.</p>
       <p class="ai-body">Plain-English answers from your own data, tailored to your business.</p>
       <p class="ai-guard"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 3v5c0 4.4-3 8.3-7 9.5C8 19.3 5 15.4 5 11V6z"/><path d="M9 12l2 2 4-4"/></svg>Grounded in your data. It recommends, and you decide.</p>
     </div>
@@ -1491,7 +1478,7 @@
 <div class="link"><span>every rescan feeds stage 01</span></div>
 <section class="stage" data-stage="3">
   <div class="sdot" aria-hidden="true">04</div>
-  <div class="shead"><p class="eb">Stage 04 &middot; Stay ahead</p><h3>What changed?</h3><p class="i">Set your schedule once. Changes come to you.</p></div>
+  <div class="shead"><p class="eb">Stage 04 &middot; Stay ahead</p><h3>What changed?</h3><p class="i">Partners and buyers shift over time. Set your schedule once, and changes come to you.</p></div>
   
   <div class="cards"><article class="card">
   <button class="chead" type="button" aria-expanded="false" aria-controls="svc-cd9">
@@ -1555,14 +1542,20 @@
   </div>
 </div></section>
 
-<section class="plans" id="how-it-works" aria-labelledby="plans-h"><div class="inner">
-  <p class="eb">How it works</p>
-  <h2 class="h2" id="plans-h">Start free. Add a plan when the findings call for it.</h2>
+<section class="plans" id="plans" aria-labelledby="plans-h"><div class="inner">
+  <p class="eb">Plans</p>
+  <h2 class="h2" id="plans-h">Start free. Stay covered as things change.</h2>
   <div class="pgrid">
-    <article class="plan">
+    <article class="plan has-pf">
       <p class="pk">Free scan</p>
       <p class="pp"><b>Free</b></p>
-      <p class="pd">Health Score, floor signal and the count of missing exchanges.</p>
+      <p class="pd">Where your supply chain stands today. No signup.</p>
+      <div class="pfs">
+        <div class="pf"><b>Health Score:</b> your supply chain from the buyer&rsquo;s side, in one score</div>
+        <div class="pf"><b>Missing exchanges:</b> how many premium exchanges are missing</div>
+        <div class="pf"><b>Floor signal:</b> a first read on your price floors</div>
+        <div class="pf"><b>Top fixes:</b> which issues to fix first</div>
+      </div>
       <a class="btn" href="https://app.valadisse.com/scan" target="_blank">Run Your Free Scan →</a>
     </article>
     <article class="plan has-pf">
@@ -1573,12 +1566,12 @@
       <p class="pn" data-holiday-until="2026-12-31">50% off your first 6 months, then $299/mo</p>
       <p class="pd">Named exchanges, report scores and a weekly report. You run it, on demand.</p>
       <div class="pfs">
-        <div class="pf">Full Supply Chain Health scan (deeper than the free preview)</div>
-        <div class="pf">Findings report with the missing exchanges named</div>
-        <div class="pf">Supply chain change detection each time you scan</div>
-        <div class="pf">Ad server CSV upload</div>
-        <div class="pf">Weekly report by email: your latest scan and what changed</div>
-        <div class="pf">Floor Optimization Index and the report-based Demand Diversity scores</div>
+        <div class="pf"><b>Full Health scan:</b> deeper than the free preview</div>
+        <div class="pf"><b>Findings report:</b> the missing exchanges named</div>
+        <div class="pf"><b>Change detection:</b> each scan compared with your last</div>
+        <div class="pf"><b>Ad server CSV upload:</b> add your own report data</div>
+        <div class="pf"><b>Weekly report:</b> your latest scan and what changed, by email</div>
+        <div class="pf"><b>Report scores:</b> Floor Optimization Index and Demand Diversity</div>
       </div>
       <a class="btn dk" href="https://app.valadisse.com/signup?plan=starter" target="_blank">Get started</a>
     </article>
@@ -1588,9 +1581,9 @@
       <p class="pp" data-holiday-until="2026-12-31"><s><span class="sr">Regular price </span>$799</s> <b><span class="sr">holiday price </span>$399.50</b><small>/mo</small></p>
       <p class="pp" data-list-price hidden><b>$799</b><small>/mo</small></p>
       <p class="pn" data-holiday-until="2026-12-31">50% off your first 6 months, then $799/mo</p>
-      <p class="pd">Everything in Starter, run for you: scheduled rescans, an email the day something changes, and Ellis, your AI yield assistant, for your questions.</p>
+      <p class="pd">Everything in Starter, run for you: scheduled rescans and an email the day something changes.</p>
       <div class="pfs">
-        <div class="pf"><b>Ellis</b> <span class="ai-badge sm"><svg class="spark" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l1.9 5.6 5.6 1.9-5.6 1.9L12 17.5l-1.9-5.6L4.5 10l5.6-1.9z"/><path d="M19 15l.8 2.2 2.2.8-2.2.8L19 21l-.8-2.2-2.2-.8 2.2-.8z"/></svg>AI</span>, your yield assistant: plain-English answers from your own data, tailored to your business</div>
+        <div class="pf"><b>Ellis</b> <span class="ai-badge sm"><svg class="spark" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l1.9 5.6 5.6 1.9-5.6 1.9L12 17.5l-1.9-5.6L4.5 10l5.6-1.9z"/><path d="M19 15l.8 2.2 2.2.8-2.2.8L19 21l-.8-2.2-2.2-.8 2.2-.8z"/></svg>AI</span>, your yield assistant: works like the in-house analyst enterprise publishers rely on</div>
         <div class="pf"><b>Scheduled monitoring:</b> daily, weekly or monthly, your choice</div>
         <div class="pf"><b>Change alerts:</b> emailed the day your supply chain changes</div>
         <div class="pf"><b>Early access</b> to new features</div>
@@ -1598,12 +1591,22 @@
       </div>
       <a class="btn" href="https://app.valadisse.com/signup?plan=pro" target="_blank">Start Pro</a>
     </article>
-    <article class="plan">
+    <article class="plan has-pf">
       <p class="pk">The Strategist</p>
       <p class="pp"><b>By engagement</b></p>
       <p class="pd">Hands-on help when the fix is structural, scoped from the scan&rsquo;s findings.</p>
+      <div class="pfs">
+        <div class="pf"><b>Vendor stack review:</b> which partners earn their place</div>
+        <div class="pf"><b>Contract review:</b> a clear read on terms before you sign</div>
+        <div class="pf"><b>Identity strategy:</b> first-party data and cookieless audiences</div>
+        <div class="pf"><b>Second opinion:</b> on anything else in your stack</div>
+      </div>
       <a class="btn ghost" href="#advisory" onclick="document.getElementById('advisory').scrollIntoView({behavior:'smooth'});return false;">See Advisory</a>
     </article>
+  </div>
+  <div class="rs-call">
+    <p class="rs-1">Ad networks and managed platforms commonly keep <a href="https://help.mediavine.com/pro-revenue-share" target="_blank" rel="noopener noreferrer" aria-label="published terms">10%</a> to <a href="https://help.raptive.com/hc/en-us/articles/360031181471-Raptive-FAQs" target="_blank" rel="noopener noreferrer" aria-label="published terms">25%</a> of your ad revenue.</p>
+    <p class="rs-2">On $250,000 a year, that is <b>$25,000 to $62,500</b>. Valadisse is a <b>flat monthly fee</b>, so your revenue stays yours.</p>
   </div>
 </div></section>
 
@@ -1622,6 +1625,10 @@
     <details class="faq-item">
       <summary>What does the free scan show?</summary>
       <p>A Supply Chain Health Score, a floor signal and how many exchanges are missing from a publisher’s ad supply chain. Paid plans add the named exchanges, scheduled monitoring, change alerts and a weekly report.</p>
+    </details>
+    <details class="faq-item">
+      <summary>Why keep a plan once the first fixes are done?</summary>
+      <p>Because a supply chain rarely stays put. Partners come and go, buyers shift spend and platforms change how they buy. The free scan shows where a site stands today. Starter compares every scan with the last, and Pro rescans on a schedule, emails the day something changes, and answers questions through Ellis, the AI yield assistant.</p>
     </details>
     <details class="faq-item">
       <summary>What is ads.txt?</summary>
@@ -1802,7 +1809,7 @@
   // ── Page meta per section ──────────────────────
   const pageMeta = {
     'home':         { path: '/',              title: 'Valadisse | Ad monetization diagnostics for independent publishers', desc: 'Valadisse shows independent publishers why ad inventory is filtered out of buyer demand and what to fix. Run a free scan.' },
-    'services':     { path: '/services/',     title: 'Services | Valadisse ad monetization diagnostics', desc: 'What the free scan shows, what Starter and Pro add, Ellis, the AI yield assistant in Pro, and Advisory scoped by engagement.' },
+    'services':     { path: '/services/',     title: 'Services | Valadisse ad monetization diagnostics', desc: 'What the free scan shows, what Starter and Pro add, Ellis, the AI yield assistant, and Advisory scoped by engagement.' },
     'contact':      { path: '/contact/',      title: 'Contact | Valadisse', desc: 'Get in touch with Valadisse, or run the free ads.txt scan first and bring the findings to the conversation.' }
   };
  
