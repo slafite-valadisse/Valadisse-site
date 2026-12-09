@@ -18,6 +18,10 @@ Home's hero is the pinned headline, the canonical definition, then two short
 points: "Keeps watching" and Ellis with the AI pill (Stephan, 2026-12-08: Ellis-first,
 not buried in the paragraph). Keep the paragraph to the definition alone.
 
+Services plan cards: every card uses bold bullet titles (Stephan, 2026-12-08). The
+revenue-share callout under the cards matches the app pricing page's EvidenceCallout
+word for word, including its two source links; change both together.
+
 The canonical definition (`CANONICAL_DEFINITION` in `scripts/build-pages.mjs`) is
 used verbatim on Home, on Services and in the Organization JSON-LD; check-claims
 pins it. The product lives in a
