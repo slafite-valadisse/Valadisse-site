@@ -219,6 +219,7 @@ ${main}
 
 ${footer}
 ${blogScript}
+<script src="/v.js" defer></script>
 </body>
 </html>
 `;
