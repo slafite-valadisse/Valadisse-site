@@ -27,16 +27,16 @@ used verbatim on Home, on Services and in the Organization JSON-LD; check-claims
 pins it. The product lives in a
 separate repo (app.valadisse.com); the claims here have to stay true to it.
 
-## New pills and holiday pricing
+## New pills and prices
 
 - A **New** pill (`<span class="new-pill" data-shipped="YYYY-MM-DD" hidden>New</span>`)
   marks a feature from the Live table for 60 days after the date it shipped in the
   app. The script shows it until then and removes it after, so it never goes stale.
   Use the app's merge date. Never on anything Coming soon.
-- Prices on Services mirror the app's pricing card exactly, including the holiday
-  offer (50% off the first 6 months, through Dec 31, 2026 Pacific). Holiday lines
-  carry `data-holiday-until`; after that date the script swaps in the list price.
-  If the app's offer changes, change both together.
+- Prices on Services mirror the app's pricing card exactly: list prices only,
+  Starter $149/mo and Pro $199/mo. The holiday offer ended Dec 31, 2026 and its
+  lines and script were removed (Stephan, 2026-12-31). If the app's prices
+  change, change both together.
 
 ## Claims
 
